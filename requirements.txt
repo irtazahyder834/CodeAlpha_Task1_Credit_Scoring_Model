@@ -1,0 +1,14 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+streamlit>=1.32
+xgboost>=2.0
+jupyter>=1.0
+nbconvert>=7.16
+
+# gui_app.py uses tkinter, which ships with the standard Python installer on
+# Windows/macOS. On Linux you may need to install it separately, e.g.:
+#   sudo apt-get install python3-tk
