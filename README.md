@@ -236,6 +236,11 @@ tool and should never be used as a substitute for professional medical advice.
 
 ---
 
-## 👤 Author
+👨‍💻 Author
 
-Developed as part of the **CodeAlpha Machine Learning Internship**.
+Irtaza Hyder
+Machine Learning Intern at CodeAlpha
+Bachelor of Science in Computer Science (BSCS)
+
+
+⭐ If you found this project useful, consider giving the repository a star.
