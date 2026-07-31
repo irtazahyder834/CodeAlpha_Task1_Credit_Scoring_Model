@@ -7,6 +7,7 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
+
 A complete, production-style machine learning system that predicts the likelihood of
 heart disease from a patient's clinical and demographic data. The project covers the
 full ML lifecycle: data cleaning, exploratory analysis, feature engineering, model
