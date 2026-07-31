@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Heart Disease Prediction Banner" width="100%">
+</p>
+
 # 🫀 Disease Prediction from Medical Data
 
 **CodeAlpha Machine Learning Internship — Project 4**
