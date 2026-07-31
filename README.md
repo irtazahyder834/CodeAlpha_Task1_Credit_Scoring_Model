@@ -3,6 +3,10 @@
 </p>
 
 # 🫀 Disease Prediction from Medical Data
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange?logo=scikitlearn)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 A complete, production-style machine learning system that predicts the likelihood of
 heart disease from a patient's clinical and demographic data. The project covers the
