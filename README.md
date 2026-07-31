@@ -4,8 +4,6 @@
 
 # 🫀 Disease Prediction from Medical Data
 
-**CodeAlpha Machine Learning Internship — Project 4**
-
 A complete, production-style machine learning system that predicts the likelihood of
 heart disease from a patient's clinical and demographic data. The project covers the
 full ML lifecycle: data cleaning, exploratory analysis, feature engineering, model
